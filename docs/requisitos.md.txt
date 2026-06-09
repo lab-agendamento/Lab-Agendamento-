@@ -1,0 +1,126 @@
+---
+
+15. REQUISITOS DO SISTEMA
+
+---
+
+Para funcionamento do sistema em ambiente local (localhost), será necessário:
+
+Hardware mínimo:
+
+* 1 computador dedicado para servidor local;
+* processador básico;
+* mínimo de 4GB de RAM;
+* armazenamento disponível;
+* acesso à rede local da escola.
+
+Sistema operacional:
+
+* Windows 10 ou superior
+  OU
+* Linux.
+
+Programas necessários:
+
+* XAMPP
+  OU
+* WAMP
+  OU
+* Laragon
+
+Esses programas permitem executar:
+
+* Apache;
+* PHP;
+* servidor localhost.
+
+Navegador:
+
+* Google Chrome;
+* Microsoft Edge;
+* Firefox;
+* ou similares.
+
+---
+
+16. FUNCIONAMENTO EM LOCALHOST
+
+---
+
+O sistema foi planejado para funcionar inicialmente em localhost dentro da rede da escola.
+
+A proposta é utilizar um computador do laboratório funcionando como servidor local, mantendo o sistema disponível para acesso interno.
+
+Isso permitirá:
+
+* acesso rápido;
+* testes locais;
+* funcionamento sem internet externa;
+* facilidade de manutenção.
+
+---
+
+17. PERSISTÊNCIA DE DADOS
+
+---
+
+Inicialmente o sistema utiliza SESSION para armazenar reservas temporárias.
+
+Porém, foi planejada a utilização de arquivos JSON para registrar logs e histórico das reservas.
+
+O uso do JSON permitirá:
+
+* manter registros mesmo após reinicialização;
+* reduzir perda de informações;
+* salvar histórico de agendamentos;
+* melhorar confiabilidade do sistema.
+
+Essa solução foi escolhida por:
+
+* simplicidade;
+* facilidade de implementação;
+* compatibilidade com o nível atual da equipe;
+* ausência de necessidade imediata de banco de dados MySQL.
+
+---
+
+18. POSSÍVEIS PROBLEMAS PREVISTOS
+
+---
+
+A equipe identificou alguns possíveis problemas:
+
+* queda de energia;
+* desligamento inesperado;
+* perda de sessão;
+* reinicialização do computador servidor;
+* falhas no localhost.
+
+Por isso, o sistema futuramente poderá incluir:
+
+* salvamento automático;
+* backup de logs;
+* banco de dados MySQL;
+* melhorias de segurança e estabilidade.
+
+---
+
+19. EVOLUÇÃO FUTURA DO SERVIDOR
+
+---
+
+Em módulos futuros, o sistema poderá evoluir para:
+
+* servidor dedicado;
+* banco de dados MySQL;
+* acesso remoto;
+* autenticação de usuários;
+* múltiplos laboratórios;
+* sistema web mais completo.
+
+O localhost foi escolhido inicialmente por ser:
+
+* simples;
+* gratuito;
+* fácil de configurar;
+* adequado para aprendizado.

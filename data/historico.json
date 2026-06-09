@@ -1,0 +1,81 @@
+[
+    {
+        "pc": "PC01",
+        "nome": "CESAR",
+        "turma": "3a",
+        "horario_inicio": "10:30",
+        "horario_fim": "10:50"
+    },
+    {
+        "protocolo": "LAB-8100",
+        "pc": "PC01",
+        "nome": "Allef Pablo Dos Santos",
+        "turma": "1\u00ba Redes B",
+        "horario_inicio": "09:30",
+        "horario_fim": "10:30",
+        "data_reserva": "07\/06\/2026 20:32:11"
+    },
+    {
+        "protocolo": "LAB-7414",
+        "pc": "PC01",
+        "nome": "Allef Pablo Dos Santos",
+        "turma": "1\u00ba Redes B",
+        "horario_inicio": "09:30",
+        "horario_fim": "10:30",
+        "data_reserva": "07\/06\/2026 20:38:07"
+    },
+    {
+        "protocolo": "LAB-8397",
+        "pc": "PC01",
+        "nome": "Allef Pablo Dos Santos",
+        "turma": "1\u00ba Log\u00edstica A",
+        "horario_inicio": "10:30",
+        "horario_fim": "20:30",
+        "data_reserva": "07\/06\/2026 20:38:56"
+    },
+    {
+        "protocolo": "LAB-7958",
+        "pc": "PC01",
+        "nome": "Allef Pablo Dos Santos",
+        "turma": "1\u00ba Log\u00edstica A",
+        "horario_inicio": "10:30",
+        "horario_fim": "20:30",
+        "data_reserva": "07\/06\/2026 20:41:14"
+    },
+    {
+        "protocolo": "LAB-9780",
+        "pc": "PC01",
+        "nome": "Allef Pablo Dos Santos",
+        "turma": "1\u00ba Log\u00edstica A",
+        "horario_inicio": "10:30",
+        "horario_fim": "20:30",
+        "data_reserva": "07\/06\/2026 20:43:13"
+    },
+    {
+        "protocolo": "LAB-6594",
+        "pc": "PC02",
+        "nome": "jo\u00e3ozinho",
+        "turma": "1\u00ba Log\u00edstica A",
+        "horario_inicio": "10:30",
+        "horario_fim": "10:50",
+        "data_reserva": "07\/06\/2026 20:47:55"
+    },
+    {
+        "protocolo": "LAB-2874",
+        "pc": "PC01",
+        "nome": "renan ",
+        "turma": "1\u00ba Redes B",
+        "horario_inicio": "10:30",
+        "horario_fim": "12:30",
+        "data_reserva": "07\/06\/2026 21:54:53"
+    },
+    {
+        "protocolo": "LAB-5886",
+        "pc": "PC01",
+        "nome": "estev\u00e3o",
+        "turma": "1\u00ba Administra\u00e7\u00e3o A",
+        "horario_inicio": "13:50",
+        "horario_fim": "14:30",
+        "data_reserva": "07\/06\/2026 22:04:47"
+    }
+]
